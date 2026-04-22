@@ -1,0 +1,6 @@
+{
+  "name": "ThermoTraveler",
+  "description": "Find your perfect holiday destination by temperature. Filter global cities by live 10-day forecasts or yearly climate averages to find your ideal comfort zone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
